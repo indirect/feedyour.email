@@ -193,7 +193,7 @@ GEM
     herb (0.11.3-x86_64-linux-gnu)
     highline (3.1.2)
       reline
-    honeybadger (6.10.2)
+    honeybadger (6.10.3)
       logger
       ostruct
     hotwire-livereload (2.1.2)
