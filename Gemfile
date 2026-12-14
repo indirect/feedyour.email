@@ -39,7 +39,7 @@ end
 
 gem "bootsnap", "~> 1.26", require: false
 gem "brotli", "~> 0.9.3"
-gem "cloudflare-rails", "~> 7.0"
+gem "cloudflare-rails", "~> 8.0"
 gem "cloudflare", "~> 4.4", github: "indirect/cloudflare"
 gem "data_migrate", "~> 11.3"
 gem "image_processing", "~> 2.3"
@@ -53,7 +53,7 @@ gem "ostruct", "~> 0.6.3"
 gem "progress_bar", "~> 1.3", require: false
 gem "propshaft", "~> 1.3"
 gem "puma-rufus-scheduler", "~> 0.1.0"
-gem "puma", "~> 8.1"
+gem "puma", "~> 8.2"
 gem "rack-canonical-host", "~> 1.3", require: false
 gem "reactionview", "~> 0.6.2"
 gem "ruby-vips", "~> 2.3"
