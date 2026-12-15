@@ -39,7 +39,7 @@ end
 
 gem "bootsnap", "~> 1.26", require: false
 gem "brotli", "~> 0.9.3"
-gem "cloudflare-rails", "~> 8.0"
+gem "cloudflare-rails", "~> 8.1"
 gem "cloudflare", "~> 4.4", github: "indirect/cloudflare"
 gem "data_migrate", "~> 11.3"
 gem "image_processing", "~> 2.3"
