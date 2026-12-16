@@ -37,7 +37,7 @@ group :production do
   gem "rack-attack", "~> 6.7"
 end
 
-gem "bootsnap", "~> 1.26", require: false
+gem "bootsnap", "~> 1.27", require: false
 gem "brotli", "~> 0.9.3"
 gem "cloudflare-rails", "~> 8.1"
 gem "cloudflare", "~> 4.4", github: "indirect/cloudflare"
@@ -46,7 +46,7 @@ gem "image_processing", "~> 2.3"
 gem "importmap-rails", "~> 2.2"
 gem "jb", "~> 0.9.0"
 gem "litestack", "~> 0.4.5", github: "indirect/litestack"
-gem "litestream", "~> 0.16.1"
+gem "litestream", "~> 0.16.2"
 gem "mail", "~> 2.9"
 gem "nilify_blanks", "~> 2.0"
 gem "ostruct", "~> 0.6.3"
