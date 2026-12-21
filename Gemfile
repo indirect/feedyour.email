@@ -5,7 +5,7 @@ gem "rails", "~> 8.1"
 
 group :development, :test do
   gem "assert_json", "~> 1.0.0", require: false
-  gem "debug", "~> 1.11", platforms: %i[mri]
+  gem "debug", "~> 1.12", platforms: %i[mri]
   gem "json-schema", "~> 6.2", require: false
   gem "libxml-ruby", "~> 6.0"
   gem "pry-rails", "~> 0.3.11"
@@ -46,7 +46,7 @@ gem "image_processing", "~> 2.3"
 gem "importmap-rails", "~> 2.2"
 gem "jb", "~> 0.9.0"
 gem "litestack", "~> 0.4.5", github: "indirect/litestack"
-gem "litestream", "~> 0.16.2"
+gem "litestream", "~> 0.17.0"
 gem "mail", "~> 2.9"
 gem "nilify_blanks", "~> 2.0"
 gem "ostruct", "~> 0.6.3"
