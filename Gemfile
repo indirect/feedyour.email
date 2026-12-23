@@ -5,7 +5,7 @@ gem "rails", "~> 8.1"
 
 group :development, :test do
   gem "assert_json", "~> 1.0.0", require: false
-  gem "debug", "~> 1.12", platforms: %i[mri]
+  gem "debug", "~> 1.13", platforms: %i[mri]
   gem "json-schema", "~> 6.2", require: false
   gem "libxml-ruby", "~> 6.0"
   gem "pry-rails", "~> 0.3.11"
