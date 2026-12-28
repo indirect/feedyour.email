@@ -25,7 +25,7 @@ group :development do
   gem "rubocop-factory_bot", "~> 2.27", require: false
   gem "rubocop-gemfile", "~> 0.1.0.beta3", require: false
   gem "rubocop-rails", "~> 2.38", require: false
-  gem "rubocop-rspec_rails", "~> 2.33", require: false
+  gem "rubocop-rspec_rails", "~> 2.34", require: false
   gem "rubocop-rspec", "~> 3.7", require: false
   gem "standard", "~> 1.50", require: false
   gem "web-console", "~> 4.2"
@@ -41,7 +41,7 @@ gem "bootsnap", "~> 1.27", require: false
 gem "brotli", "~> 0.9.3"
 gem "cloudflare-rails", "~> 8.1"
 gem "cloudflare", "~> 4.4", github: "indirect/cloudflare"
-gem "data_migrate", "~> 11.3"
+gem "data_migrate", "~> 11.5"
 gem "image_processing", "~> 2.3"
 gem "importmap-rails", "~> 2.2"
 gem "jb", "~> 0.9.0"
@@ -58,6 +58,6 @@ gem "rack-canonical-host", "~> 1.3", require: false
 gem "reactionview", "~> 0.6.2"
 gem "ruby-vips", "~> 2.3"
 gem "rufus-scheduler", "~> 3.9"
-gem "sqlite3", "~> 2.10"
+gem "sqlite3", "~> 2.11"
 gem "tailwindcss-rails", "~> 4.7"
 gem "turbo-rails", "~> 2.0"
