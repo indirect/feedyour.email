@@ -58,6 +58,6 @@ gem "rack-canonical-host", "~> 1.3", require: false
 gem "reactionview", "~> 0.6.2"
 gem "ruby-vips", "~> 2.3"
 gem "rufus-scheduler", "~> 3.9"
-gem "sqlite3", "~> 2.11"
+gem "sqlite3", "~> 2.12"
 gem "tailwindcss-rails", "~> 4.7"
 gem "turbo-rails", "~> 2.0"
