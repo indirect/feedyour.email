@@ -55,7 +55,7 @@ gem "propshaft", "~> 1.3"
 gem "puma-rufus-scheduler", "~> 0.1.0"
 gem "puma", "~> 8.2"
 gem "rack-canonical-host", "~> 1.3", require: false
-gem "reactionview", "~> 0.6.2"
+gem "reactionview", "~> 0.6.3"
 gem "ruby-vips", "~> 2.3"
 gem "rufus-scheduler", "~> 3.9"
 gem "sqlite3", "~> 2.12"
